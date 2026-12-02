@@ -1,0 +1,6 @@
+AgentTrust freeware terms — v0.1.0-preview
+Copyright (c) 2026 darshan7318. All rights reserved.
+
+Permission is granted to use the proprietary application free of charge for personal and internal business purposes and to make reasonable backup copies. No subscription or activation is required. Redistribution, resale and modification of the proprietary application are not permitted except as allowed by applicable law. Third-party components remain subject to their own licenses; these terms do not restrict rights granted under those licenses.
+
+THE APPLICATION IS PROVIDED AS IS, WITHOUT WARRANTY, TO THE EXTENT PERMITTED BY LAW. The publisher is not liable for damages arising from use to the extent permitted by law.
